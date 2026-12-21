@@ -1,0 +1,9 @@
+event_id,order_id,revision,region,qty,unit_cents,status
+E01,O1,1, east ,2,1000,paid
+E02,O2,1,West,1,3000,Paid
+E02,O2,1,West,1,3000,Paid
+E03,O3,1,East,two,500,Paid
+E04,O4,1,West,1,900,Cancelled
+E05,O5,1,East,3,500,Paid
+E06,O6,1,West,2,750,Paid
+E07,O1,2,East,3,1000,Paid

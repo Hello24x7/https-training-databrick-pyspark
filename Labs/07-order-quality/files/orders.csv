@@ -1,0 +1,8 @@
+order_id,region,qty_raw,price_raw
+A01, east ,2,1250
+A01, east ,2,1250
+A02,west,three,500
+A03, ,1,900
+A04,East,0,400
+A05,WEST,3,700
+A06,East,1,bad

@@ -1,0 +1,5 @@
+payment_id,region,cents,status
+P1,East,3000,Paid
+P2,East,4000,Paid
+P3,West,4000,Paid
+P4,West,800,Refunded

@@ -1,0 +1,6 @@
+order_id,region,quantity,unit_cents
+001,East,2,1250
+002,West,1,3000
+003,,3,500
+004,East,1,1250
+005,West,2,750

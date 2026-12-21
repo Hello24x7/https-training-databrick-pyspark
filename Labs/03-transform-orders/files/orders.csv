@@ -1,0 +1,7 @@
+id,region,status,qty,price_cents
+1,East,Paid,2,1250
+2,West,Paid,1,3000
+3,East,Cancelled,5,1000
+4,West,Paid,3,500
+5,East,Paid,1,1250
+6,East,Paid,2,750
